@@ -1,0 +1,271 @@
+[
+  {
+    "FirearmID": "AMagII",
+    "MagazineBlacklist": [],
+    "MagazineWhitelist": [
+        "MagazineAMagII"
+    ],
+    "ClipBlacklist": [],
+    "ClipWhitelist": [],
+    "SpeedLoaderBlacklist": [],
+    "SpeedLoaderWhitelist": [],
+    "RoundBlacklist": [],
+    "RoundWhitelist": []
+  },
+  {
+    "FirearmID": "M119mmAuto",
+    "MagazineBlacklist": [
+        "MagazineAMagII"
+    ],
+    "MagazineWhitelist": [],
+    "ClipBlacklist": [],
+    "ClipWhitelist": [],
+    "SpeedLoaderBlacklist": [],
+    "SpeedLoaderWhitelist": [],
+    "RoundBlacklist": [],
+    "RoundWhitelist": []
+  },
+  {
+    "FirearmID": "M119mmBurst",
+    "MagazineBlacklist": [
+        "MagazineAMagII"
+    ],
+    "MagazineWhitelist": [],
+    "ClipBlacklist": [],
+    "ClipWhitelist": [],
+    "SpeedLoaderBlacklist": [],
+    "SpeedLoaderWhitelist": [],
+    "RoundBlacklist": [],
+    "RoundWhitelist": []
+  },
+  {
+    "FirearmID": "M119mmSemi",
+    "MagazineBlacklist": [
+        "MagazineAMagII"
+    ],
+    "MagazineWhitelist": [],
+    "ClipBlacklist": [],
+    "ClipWhitelist": [],
+    "SpeedLoaderBlacklist": [],
+    "SpeedLoaderWhitelist": [],
+    "RoundBlacklist": [],
+    "RoundWhitelist": []
+  },
+  {
+    "FirearmID": "Defender45",
+    "MagazineBlacklist": [],
+    "MagazineWhitelist": [
+        "MagazineDefender45"
+    ],
+    "ClipBlacklist": [],
+    "ClipWhitelist": [],
+    "SpeedLoaderBlacklist": [],
+    "SpeedLoaderWhitelist": [],
+    "RoundBlacklist": [],
+    "RoundWhitelist": []
+  },
+  {
+    "FirearmID": "M1911Stamped",
+    "MagazineBlacklist": [
+        "MagazineDefender45"
+    ],
+    "MagazineWhitelist": [],
+    "ClipBlacklist": [],
+    "ClipWhitelist": [],
+    "SpeedLoaderBlacklist": [],
+    "SpeedLoaderWhitelist": [],
+    "RoundBlacklist": [],
+    "RoundWhitelist": []
+  },
+  {
+    "FirearmID": "M1911Classic",
+    "MagazineBlacklist": [
+        "MagazineDefender45"
+    ],
+    "MagazineWhitelist": [],
+    "ClipBlacklist": [],
+    "ClipWhitelist": [],
+    "SpeedLoaderBlacklist": [],
+    "SpeedLoaderWhitelist": [],
+    "RoundBlacklist": [],
+    "RoundWhitelist": []
+  },
+  {
+    "FirearmID": "M1911Dillinger",
+    "MagazineBlacklist": [
+        "MagazineDefender45"
+    ],
+    "MagazineWhitelist": [],
+    "ClipBlacklist": [],
+    "ClipWhitelist": [],
+    "SpeedLoaderBlacklist": [],
+    "SpeedLoaderWhitelist": [],
+    "RoundBlacklist": [],
+    "RoundWhitelist": []
+  },
+  {
+    "FirearmID": "M1911Gold",
+    "MagazineBlacklist": [
+        "MagazineDefender45"
+    ],
+    "MagazineWhitelist": [],
+    "ClipBlacklist": [],
+    "ClipWhitelist": [],
+    "SpeedLoaderBlacklist": [],
+    "SpeedLoaderWhitelist": [],
+    "RoundBlacklist": [],
+    "RoundWhitelist": []
+  },
+  {
+    "FirearmID": "M1911Longflop",
+    "MagazineBlacklist": [
+        "MagazineDefender45"
+    ],
+    "MagazineWhitelist": [],
+    "ClipBlacklist": [],
+    "ClipWhitelist": [],
+    "SpeedLoaderBlacklist": [],
+    "SpeedLoaderWhitelist": [],
+    "RoundBlacklist": [],
+    "RoundWhitelist": []
+  },
+  {
+    "FirearmID": "M1911Modern",
+    "MagazineBlacklist": [
+        "MagazineDefender45"
+    ],
+    "MagazineWhitelist": [],
+    "ClipBlacklist": [],
+    "ClipWhitelist": [],
+    "SpeedLoaderBlacklist": [],
+    "SpeedLoaderWhitelist": [],
+    "RoundBlacklist": [],
+    "RoundWhitelist": []
+  },
+  {
+    "FirearmID": "M1911Operator",
+    "MagazineBlacklist": [
+        "MagazineDefender45"
+    ],
+    "MagazineWhitelist": [],
+    "ClipBlacklist": [],
+    "ClipWhitelist": [],
+    "SpeedLoaderBlacklist": [],
+    "SpeedLoaderWhitelist": [],
+    "RoundBlacklist": [],
+    "RoundWhitelist": []
+  },
+  {
+    "FirearmID": "M1911Tactical",
+    "MagazineBlacklist": [
+        "MagazineDefender45"
+    ],
+    "MagazineWhitelist": [],
+    "ClipBlacklist": [],
+    "ClipWhitelist": [],
+    "SpeedLoaderBlacklist": [],
+    "SpeedLoaderWhitelist": [],
+    "RoundBlacklist": [],
+    "RoundWhitelist": []
+  },
+  {
+    "FirearmID": "DeLisleCarbine",
+    "MagazineBlacklist": [
+        "MagazineDefender45"
+    ],
+    "MagazineWhitelist": [],
+    "ClipBlacklist": [],
+    "ClipWhitelist": [],
+    "SpeedLoaderBlacklist": [],
+    "SpeedLoaderWhitelist": [],
+    "RoundBlacklist": [],
+    "RoundWhitelist": []
+  },
+  {
+    "FirearmID": "SW41Classic",
+    "MagazineBlacklist": [
+      "M1110mmExt",
+      "M1110mmHiCap",
+      "M1110mmStd"
+    ],
+    "MagazineWhitelist": [],
+    "ClipBlacklist": [],
+    "ClipWhitelist": [],
+    "SpeedLoaderBlacklist": [],
+    "SpeedLoaderWhitelist": [],
+    "RoundBlacklist": [],
+    "RoundWhitelist": []
+  },
+  {
+    "FirearmID": "SW41Heavy",
+    "MagazineBlacklist": [
+      "M1110mmExt",
+      "M1110mmHiCap",
+      "M1110mmStd"
+    ],
+    "MagazineWhitelist": [],
+    "ClipBlacklist": [],
+    "ClipWhitelist": [],
+    "SpeedLoaderBlacklist": [],
+    "SpeedLoaderWhitelist": [],
+    "RoundBlacklist": [],
+    "RoundWhitelist": []
+  },
+  {
+    "FirearmID": "SW41Modern",
+    "MagazineBlacklist": [
+      "M1110mmExt",
+      "M1110mmHiCap",
+      "M1110mmStd"
+    ],
+    "MagazineWhitelist": [],
+    "ClipBlacklist": [],
+    "ClipWhitelist": [],
+    "SpeedLoaderBlacklist": [],
+    "SpeedLoaderWhitelist": [],
+    "RoundBlacklist": [],
+    "RoundWhitelist": []
+  },
+  {
+    "FirearmID": "M1110Auto",
+    "MagazineBlacklist": [
+      "MagazineSW41_10rnd",
+      "MagazineSW41_12rnd"
+    ],
+    "MagazineWhitelist": [],
+    "ClipBlacklist": [],
+    "ClipWhitelist": [],
+    "SpeedLoaderBlacklist": [],
+    "SpeedLoaderWhitelist": [],
+    "RoundBlacklist": [],
+    "RoundWhitelist": []
+  },
+  {
+    "FirearmID": "M1110Burst",
+    "MagazineBlacklist": [
+      "MagazineSW41_10rnd",
+      "MagazineSW41_12rnd"
+    ],
+    "MagazineWhitelist": [],
+    "ClipBlacklist": [],
+    "ClipWhitelist": [],
+    "SpeedLoaderBlacklist": [],
+    "SpeedLoaderWhitelist": [],
+    "RoundBlacklist": [],
+    "RoundWhitelist": []
+  },
+  {
+    "FirearmID": "M1110Semi",
+    "MagazineBlacklist": [
+      "MagazineSW41_10rnd",
+      "MagazineSW41_12rnd"
+    ],
+    "MagazineWhitelist": [],
+    "ClipBlacklist": [],
+    "ClipWhitelist": [],
+    "SpeedLoaderBlacklist": [],
+    "SpeedLoaderWhitelist": [],
+    "RoundBlacklist": [],
+    "RoundWhitelist": []
+  }
+]

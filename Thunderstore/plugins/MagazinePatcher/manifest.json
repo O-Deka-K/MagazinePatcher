@@ -1,0 +1,19 @@
+﻿{
+  "guid": "h3vr.magazinepatcher.deli",
+  "version": "0.4.0",
+  "require": "0.4.2",
+  "dependencies": {},
+  "name": "MagazinePatcher",
+  "description": "Better Magazine Spawning",
+  "authors": [ 
+    "Devyn Myers",
+    "ODekaK"
+  ],
+  "assets": {
+    "patcher": {},
+    "setup": {
+      "MagazinePatcher.dll": "deli:assembly",
+    },
+    "runtime": {}
+  }
+}

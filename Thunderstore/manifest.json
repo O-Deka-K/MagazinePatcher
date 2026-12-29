@@ -1,0 +1,12 @@
+{
+    "name": "MagazinePatcher",
+    "author": "ODekaK",
+    "version_number": "0.4.0",
+    "website_url": "https://github.com/O-Deka-K/MagazinePatcher",
+    "description": "Better Magazine Spawning!",
+    "dependencies": [
+        "Sirdoggy-OtherLoaderPatched-2.5.3",
+        "nrgill28-Sodalite-1.1.0",
+        "Stratum-Stratum-1.1.1"
+    ]
+}
