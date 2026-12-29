@@ -12,7 +12,7 @@ using Valve.Newtonsoft.Json;
 
 namespace MagazinePatcher
 {
-    [BepInPlugin("h3vr.magazinepatcher", "MagazinePatcher", "0.3.3")]
+    [BepInPlugin("h3vr.magazinepatcher", "MagazinePatcher", "0.4.0")]
     [BepInDependency("h3vr.otherloader", "2.5.1")]
     [BepInDependency("nrgill28.Sodalite")]
     [BepInDependency(StratumRoot.GUID, StratumRoot.Version)]
