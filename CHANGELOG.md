@@ -33,3 +33,6 @@
 - AMagII and Modul_1911 9mm incorrectly share the same magazine type, so these have been separated via blacklist.
 - SW41 and Modul_1911 10mm incorrectly share the same magazine type, so these have been separated via blacklist.
 - Defender 45 mag causes clipping issues in some 1911s, so it's been blacklisted from those guns.
+
+### [0.4.0] - 2026-12-29 - Optimization Fixes
+- Contributed by Sirdoggy: RAM optimization fixes. Unloads mods from memory while building the cache. This helps prevent out-of-memory crashes.

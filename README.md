@@ -1,5 +1,22 @@
 # MagazinePatcher
 
+## What's New
+
+1. RAM optimization fixes by Sirdoggy. MagazinePatcher loads every weapon mod into memory when creating its cache, and this unloads them during the process so there's less chance of crashing from running out of memory.
+2. Now requires OtherLoaderPatched, which is an update for OtherLoader by devyndamonster. Similar to this mod, you can have the original and updated mods installed at the same time.
+
+### IMPORTANT
+
+RAM optimization will only work if `OptimizeMemory` is **true** in `OtherLoaderPatched.cfg`. `OptimizeMemory` is ***false by default***, for compatibility with Linux/Proton (someone reported that it was causing crashes).
+
+In r2modman, go to Config Editor > `BepInEx\config\OtherLoaderPatched.cfg` and set `OptimizeMemory` to **true**, then press Save.
+
+### Recommended
+
+If you use any ModulWorkshop mods and you want more RAM optimization, then I recommend [ModulWorkshop Optimizer](https://thunderstore.io/c/h3vr/p/Sirdoggy/ModulWorkshop_Optimizer/) by Sirdoggy. It has similar fixes to help prevent out of memory crashes.
+
+## What is This?
+
 #### Better Magazine Spawning!
 
 MagazinePatcher is an H3VR mod that assigns more magazines to compatible firearms. 
@@ -12,16 +29,17 @@ This is not ideal, as some firearms can only spawn with one or two magazines, wh
 
 This is a continuation of MagazinePatcher by devyndamonster, since Devyn has retired from H3VR. It's meant to replace the original MagazinePatcher entirely. The code has been updated from Deli to Stratum, which fixes the bug where the TNH lobby gets stuck on "Caching Items".
 
-This mod now has a patcher that **disables the original MagazinePatcher** if you have it installed. It renames the DLL and manifest with the extension .bak. You can disable or uninstall the original MagazinePatcher in r2modman if you like.
+This mod now has a patcher that **disables the original MagazinePatcher** if you have it installed. It renames the DLL and manifest with the extension .bak. You can disable the original MagazinePatcher in r2modman if you like, but you don't have to.
 
 Yes, you _can_ use **CachedCompatibleMags.json** from the original version if you want.
 
 ## Why should you use MagazinePatcher?
+
 - It allows modded weapons to spawn with magazines
 - It adds variety to magazine drops in TNH
-- It provides important datastructures which other mods can use to get compatible magazines
+- It provides important data structures that other mods can use to get compatible magazines
 
-## Comparisons with vanilla
+## Comparisons with Vanilla
 
 #### Magazines that can spawn in vanilla
 ![Vanilla](https://i.imgur.com/BjJHrSa.jpg)
@@ -30,11 +48,11 @@ Yes, you _can_ use **CachedCompatibleMags.json** from the original version if yo
 ![Patched](https://i.imgur.com/Eb0zFme.jpg)
 
 ## Installation
+
 1. Install [r2modman](https://thunderstore.io/c/h3vr/p/ebkr/r2modman/) (mod manager) and set it up for H3VR.
 2. Install [Stratum](https://thunderstore.io/c/h3vr/p/Stratum/Stratum/) and any related dependencies using r2modman.
-3. Install [Otherloader](https://thunderstore.io/c/h3vr/p/devyndamonster/OtherLoader/) and any related dependencies using r2modman.
-4. If you have `devyndamonster-MagazinePatcher`, then you can disable it. In r2modman, press the button "**Disable devyndamonster-MagazinePatcher only**" after you click the disable switch.
-5. Install [MagazinePatcher](https://thunderstore.io/c/h3vr/p/ODekaK/MagazinePatcher/) using r2modman, or download `ODekaK-MagazinePatcher-X.X.X.zip` and import as a local mod (Settings > Profile > Import local mod).
+3. Install [OtherloaderPatched](https://thunderstore.io/c/h3vr/p/Sirdoggy/OtherLoaderPatched/) and any related dependencies using r2modman.
+4. Install [MagazinePatcher](https://thunderstore.io/c/h3vr/p/ODekaK/MagazinePatcher/) using r2modman, or download `ODekaK-MagazinePatcher-X.X.X.zip` and import as a local mod (Settings > Profile > Import local mod).
 
 ## Caching Tips
 
@@ -43,6 +61,12 @@ This mod builds a cache of all firearms, magazines, clips, speedloaders and ammo
 `\H3VR\profiles\<profile_name>\BepInEx\cache\MagazinePatcher\CachedCompatibleMags.json`
 
 When you start H3VR for the first time after installing MagazinePatcher, it will build the cache. This takes some time. You can go to the TNH lobby and view the progress above the character selection screen.
+
+#### New Method
+
+Enable `OptimizeMemory` in `OtherLoaderPatched.cfg`. See instructions above.
+
+#### Old Method
 
 If you have a whole lot of mods, then the caching process can run out of memory and possibly crash the game. Mods like ModulAK and ModulAR are especially large. If this happens, then **try the XL Cache option below**.
 
@@ -56,7 +80,7 @@ If that doesn't work for you for some reason, then you can build the cache incre
  
 ## New Features/Options
 
-From outside of H3VR, you can go to r2modman Config Editor > `BepInEx\config\h3vr.magazinepatcher.cfg` to edit these.
+From outside of H3VR, you can go to r2modman Config Editor > `BepInEx\config\h3vr.magazinepatcher.cfg` to edit these. Don't forget to save!
 
 From within H3VR, you can go to wrist menu > Custom Buttons > Spawn Mod Panel > Plugins > MagazinePatcher.
 
@@ -70,11 +94,14 @@ The following three options are mutually exclusive, meaning that only one can be
 
 The starting cache is used as a starting point on the first run of MagazinePatcher. MagazinePatcher will cache items from any mods that are not currently in the cache. It will update whenever you add new mods, and items will never be removed from it unless you reset it or delete it.
 
-The default starting cache currently has all of the vanilla items from Update 113. The XL starting cache was donated by **42nfl19** and includes items from a lot of mods!
+The default starting cache currently has all of the vanilla items from Update 121. The XL starting cache was donated by **42nfl19** and includes items from a lot of mods!
 
 ## Credits
+
 devyndamonster - For creating this mod and sharing it on GitHub
 
 APintOfGravy - For the OldTweakerDisabler code, which the OldMagazinePatcherDisabler is based on, and for the techinique of impersonating the old MagazinePatcher so that TNHTweaker doesn't have a tantrum.
 
 42nfl19 - For donating the XL starting cache
+
+Sirdoggy - For optimization fixes and integration with OtherLoaderPatched
